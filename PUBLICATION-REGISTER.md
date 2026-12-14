@@ -23,3 +23,11 @@ The strategy is to access satellite and space capabilities, validate demand and 
 ## Publication note
 
 The website's illustrations are original SVG assets created for this repository. Qualitative bar graphics are process diagrams, not performance scores. No satellite ownership, licenses, signed customers, committed revenue, financing, or operational results are asserted.
+
+## Corporate IT integration
+
+The website is linked to the Eramarindo Information Technology Department as a strategic technology program. IT coordination covers satellite/network interfaces, ground-segment integration, geospatial and data engineering, analytics/AI enablement, cybersecurity, resilience and service operations. Investment, licensing, commercial commitments, funding, ownership and deployment remain separate approval matters.
+
+## Website experience
+
+The refreshed public pages use the permanent Eramarindo logo, corporate Day/Night theme, responsive layout, original SVG artwork, online master-plan reader and the corporate global language switcher (13 language options, including Arabic and Hebrew right-to-left layout).
